@@ -1,6 +1,6 @@
 <img src="profile.JPG" alt="Katerina Karoni" width="180">
 
-I am a Senior Research Associate in the Institute for Statistical Science at the University of Bristol, advised by Prof. [Anthony Lee](https://awllee.github.io) and Prof. Christophe Andrieu. My research interests include Sequential Monte Carlo and Markov chain Monte Carlo methods, Bayesian Inference, Optimisation and Dynamical Systems. 
+I am a Senior Research Associate in the Institute for Statistical Science at the University of Bristol, advised by Prof. [Anthony Lee](https://awllee.github.io) and Prof. [Christophe Andrieu](https://research-information.bris.ac.uk/en/persons/christophe-andrieu/). My research interests include Sequential Monte Carlo and Markov chain Monte Carlo methods, Bayesian Inference, Optimisation and Dynamical Systems. 
 
 I previously completed my PhD at the University of Edinburgh, under the supervision of Prof. Benedict Leimkuhler.
 
