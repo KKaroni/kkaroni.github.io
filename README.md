@@ -4,6 +4,8 @@ I am a Senior Research Associate in the Institute for Statistical Science at the
 
 I previously completed my PhD at the University of Edinburgh, under the supervision of [Prof. Benedict Leimkuhler](https://webhomes.maths.ed.ac.uk/~bleimkuh/), [Dr. Antonia Mey](https://mey-research.org/team/) and [Dr. James McDonagh](https://scholar.google.co.uk/citations?user=05chkXMAAAAJ), with support from IBM Research.
 
+Before my PhD, I studied Mechanical Engineering and Computational Fluid Mechanics at the National Technical University of Athens.
+
 See my [Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en), for a list of my publications.
 
 My email is: ve24580 [at] bristol [dot] ac [dot] uk.
