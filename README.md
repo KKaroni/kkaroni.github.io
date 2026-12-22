@@ -8,6 +8,6 @@ Before my PhD, I studied Mechanical Engineering and Computational Fluid Mechanic
 
 I co-organise the ProbAI online seminar series. You can find upcoming talks and past speakers on the [seminar homepage](https://probaiseminar.notion.site/).
 
-See my [Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en), for a list of my publications.
+You can find my publications on my [Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en).
 
 My email is: ve24580 [at] bristol [dot] ac [dot] uk.
