@@ -4,6 +4,10 @@ title: Talks
 permalink: /talks/
 ---
 
+<style>
+  .post-content h2 { font-size: 1.5rem; }
+</style>
+
 ## 2026
 
 - **September** - ProbAI Hub Workshop, University of Manchester (invited talk)
