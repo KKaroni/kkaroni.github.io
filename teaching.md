@@ -4,6 +4,10 @@ title: Teaching
 permalink: /teaching/
 ---
 
+<style>
+  .post-content h2 { font-size: 1.5rem; }
+</style>
+
 ## University of Bristol
 
 Teaching assistant and grader for:
