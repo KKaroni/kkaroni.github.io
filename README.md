@@ -6,8 +6,8 @@ I previously completed my PhD at the University of Edinburgh, under the supervis
 
 Before my PhD, I studied Mechanical Engineering and Computational Fluid Mechanics at the National Technical University of Athens.
 
-See my [Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en), for a list of my publications.
-
 I co-organise the ProbAI online seminar series on the mathematical and computational foundations of AI. You can find upcoming talks and past speakers on the [seminar homepage](https://probaiseminar.notion.site/).
+
+See my [Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en), for a list of my publications.
 
 My email is: ve24580 [at] bristol [dot] ac [dot] uk.
