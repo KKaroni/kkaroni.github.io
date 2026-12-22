@@ -25,4 +25,4 @@ permalink: /talks/
 ## 2023
 
 - **May** - Workshop on (Non)equilibrium Molecular Dynamics: Algorithms, Analysis, and Applications, University of Birmingham (invited talk)
-- **April** - Isaac Newton Institute, University of Cambridge
+- **April** - Isaac Newton Institute, University of Cambridge (invited talk)
