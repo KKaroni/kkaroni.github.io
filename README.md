@@ -4,4 +4,4 @@ I am a Senior Research Associate in the Institute for Statistical Science at the
 
 I previously completed my PhD at the University of Edinburgh, under the supervision of Prof. [Benedict Leimkuhler](https://webhomes.maths.ed.ac.uk/~bleimkuh/), Dr [Antonia Mey](https://mey-research.org/team/) and [Dr James McDonagh](https://scholar.google.co.uk/citations?user=05chkXMAAAAJ), with support from IBM Research.
 
-[Publications on Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en)
+See my [Google Scholar](https://scholar.google.com/citations?user=bFM6_BUAAAAJ&hl=en), for a list of my publications.
